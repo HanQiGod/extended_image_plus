@@ -1,5 +1,7 @@
 # extended_image_plus
 
+# 技术支持邮箱(1539841933@qq.com)。
+
 [![pub package](https://img.shields.io/pub/v/extended_image_plus.svg)](https://pub.dartlang.org/packages/extended_image_plus) [![GitHub stars](https://img.shields.io/github/stars/fluttercandies/extended_image_plus)](https://github.com/fluttercandies/extended_image_plus/stargazers) [![GitHub forks](https://img.shields.io/github/forks/fluttercandies/extended_image_plus)](https://github.com/fluttercandies/extended_image_plus/network) [![GitHub license](https://img.shields.io/github/license/fluttercandies/extended_image_plus)](https://github.com/fluttercandies/extended_image_plus/blob/master/LICENSE) [![GitHub issues](https://img.shields.io/github/issues/fluttercandies/extended_image_plus)](https://github.com/fluttercandies/extended_image_plus/issues) <a href="https://qm.qq.com/q/ZyJbSVjfSU">![FlutterCandies QQ 群](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Ffluttercandies%2F.github%2Frefs%2Fheads%2Fmain%2Fdata.yml&query=%24.qq_group_number&label=QQ%E7%BE%A4&logo=qq&color=1DACE8)
 
 Language: English| [中文简体](README-ZH.md)

@@ -1,8 +1,7 @@
 name: extended_image_plus
-description: Official extension image, support placeholder(loading)/ failed state, cache network, zoom/pan, photo view, slide out page, editor(crop,rotate,flip), painting etc.
-version: 10.0.1
-repository: https://github.com/fluttercandies/extended_image_plus
-issue_tracker: https://github.com/fluttercandies/extended_image_plus/issues
+description: Flutter 升级 3.35.7 之后，对 extended_image 插件的升级（After Flutter upgrade 3.35.7, the upgrade of extended_image plugins.）。
+version: 10.1.0
+repository: https://github.com/HanQiGod/extended_image_plus
 topics:
   - image
   - cropper
